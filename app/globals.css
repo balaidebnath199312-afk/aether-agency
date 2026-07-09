@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-space: var(--font-space-grotesk), sans-serif;
+  --font-sans: var(--font-inter), sans-serif;
+
+  --color-bg-dark: #050816;
+  --color-bg-card: #0B1120;
+  --color-accent-primary: #6C63FF;
+  --color-accent-secondary: #00D4FF;
+  --color-highlight: #FF4ECD;
+  --color-text-secondary: #A8B2D1;
+}
+
+@utility glow-mesh {
+  background: radial-gradient(circle at 50% 50%, rgba(108, 99, 255, 0.18), transparent 60%),
+              radial-gradient(circle at 20% 80%, rgba(0, 212, 255, 0.15), transparent 50%),
+              radial-gradient(circle at 80% 20%, rgba(255, 78, 205, 0.15), transparent 50%);
+}
+
+@utility text-glow {
+  text-shadow: 0 0 40px rgba(108, 99, 255, 0.4);
+}
+
+@utility glassmorphism {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@utility glassmorphism-hover {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+@utility glassmorphism-heavy {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050816;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(108, 99, 255, 0.4);
+}
+

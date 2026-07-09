@@ -1,0 +1,6 @@
+{
+  "name": "Creative Agency Website",
+  "description": "Next-generation ultra-modern, sleek, and luxurious creative agency website with premium spacing, glassmorphism, and smooth animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
